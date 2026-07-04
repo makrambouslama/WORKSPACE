@@ -1,71 +1,206 @@
-# WORKSPACE
+<div align="center">
 
-`WORKSPACE` is the public overview of the ALAMIA project ecosystem.
+# 🌐 ALAMIA WORKSPACE
 
-This repository is intentionally public and contains only high-level, non-sensitive information about ALAMIA initiatives.
+### Enterprise SaaS · AI Systems · Compliance Technology · Growth Infrastructure
 
-## Purpose
+![Status](https://img.shields.io/badge/status-active-success)
+![Visibility](https://img.shields.io/badge/repository-public-blue)
+![Projects](https://img.shields.io/badge/projects-7-orange)
+![Focus](https://img.shields.io/badge/focus-enterprise--grade-purple)
+![AI](https://img.shields.io/badge/AI-assisted-black)
 
-WORKSPACE presents the strategic structure of ALAMIA projects, including enterprise SaaS products, AI operating systems, documentation systems, marketing systems, and public-facing assets.
+---
 
-It does not contain source code, private documentation, internal prompts, customer data, credentials, architecture secrets, database schemas, or proprietary implementation details.
+**ALAMIA WORKSPACE** is the public overview of the ALAMIA project ecosystem.
 
-## Project map
+It presents the strategic structure of ALAMIA’s products, AI systems, documentation platforms, growth engines, and enterprise SaaS initiatives.
 
-| Project | Status | Description |
-|---|---:|---|
-| `ALAMIA` | Private | Official ALAMIA company website and public digital presence. |
-| `NORMIA` | Private | Enterprise regulatory compliance SaaS. |
-| `REGPRO` | Private | Existing regulatory compliance SaaS under refactoring. |
-| `SNOWIA` | Private | AI-assisted ServiceNow ticket resolution system. |
-| `AAOS` | Private | ALAMIA AI Operating System for AI rules, prompts, agents, skills, and orchestration. |
-| `AGOS` | Private | ALAMIA Growth Operating System for marketing, sales, SEO, acquisition, and go-to-market execution. |
-| `DOCIA` | Private | Documentation intelligence system for guides, procedures, runbooks, and knowledge assets. |
+</div>
 
-## ALAMIA
+---
 
-ALAMIA is the company-level public and commercial presence.
+## 🚀 Mission
 
-Its website project contains public content, brand positioning, service pages, product pages, SEO pages, legal pages, and commercial assets.
+ALAMIA builds enterprise-grade digital systems focused on:
 
-## NORMIA
+- ⚖️ regulatory compliance;
+- 🏭 industrial and operational workflows;
+- 🤖 AI-assisted productivity;
+- 📚 structured documentation intelligence;
+- 📈 growth, marketing, and go-to-market execution;
+- 🧩 scalable SaaS architecture;
+- 🔐 security, traceability, and enterprise reliability.
 
-NORMIA is an enterprise-grade regulatory compliance SaaS.
+This public repository acts as a **high-level portfolio map**.
 
-Its purpose is to help organizations manage legal and regulatory obligations, compliance assessments, evidence, action plans, audits, dashboards, and QHSE-related compliance workflows.
+It does **not** contain private source code, internal documentation, customer data, secrets, prompts, credentials, database schemas, or proprietary implementation details.
 
-## REGPRO
+---
 
-REGPRO is an existing regulatory compliance SaaS currently under refactoring.
+## 🧭 Ecosystem Map
 
-It serves as an important legacy and business knowledge source for regulatory compliance workflows, data structures, and operational lessons.
+| Project | Category | Visibility | Purpose |
+|---|---|---:|---|
+| 🏢 **ALAMIA** | Company Website | Private | Official company website and public digital presence |
+| ⚖️ **NORMIA** | SaaS Product | Private | Enterprise regulatory compliance platform |
+| 🧱 **REGPRO** | SaaS Refactoring | Private | Existing regulatory compliance SaaS under modernization |
+| ❄️ **SNOWIA** | AI Tool | Private | AI-assisted ServiceNow ticket resolution system |
+| 🧠 **AAOS** | AI Operating System | Private | Shared AI rules, agents, prompts, skills, and orchestration |
+| 📈 **AGOS** | Growth Operating System | Private | Marketing, sales, SEO, acquisition, and go-to-market execution |
+| 📚 **DOCIA** | Documentation Intelligence | Private | Guides, procedures, runbooks, and structured knowledge assets |
 
-## SNOWIA
+---
 
-SNOWIA is an AI-assisted system for ServiceNow ticket resolution.
+# 🏢 ALAMIA
 
-Its objective is to support ticket analysis, qualification, resolution assistance, documentation, and knowledge capitalization in operational IT environments.
+**ALAMIA** represents the company-level digital presence.
 
-## AAOS
+It includes public-facing assets such as:
 
-AAOS stands for `ALAMIA AI Operating System`.
+- 🌍 company website;
+- 🧭 positioning pages;
+- 🧩 service pages;
+- 🚀 product presentation pages;
+- 🔎 SEO-oriented content;
+- 📄 legal and trust pages;
+- 🎯 conversion-oriented content.
 
-It centralizes AI working methods, shared rules, prompts, agents, skills, orchestration patterns, tool configurations, and AI governance standards used across ALAMIA projects.
+ALAMIA is the institutional layer of the ecosystem.
 
-## AGOS
+It connects the company, its products, its services, and its public credibility.
 
-AGOS stands for `ALAMIA Growth Operating System`.
+---
 
-It centralizes marketing, sales, SEO, acquisition, positioning, offers, outreach, lead-generation assets, and go-to-market execution for ALAMIA and its products.
+# ⚖️ NORMIA
 
-## DOCIA
+**NORMIA** is an enterprise regulatory compliance SaaS.
 
-DOCIA is the ALAMIA documentation intelligence project.
+Its ambition is to help organizations manage complex compliance operations with stronger structure, visibility, traceability, and control.
 
-It centralizes operational documentation, HOW_TO_DO guides, runbooks, procedures, templates, knowledge assets, and reusable business or technical know-how.
+NORMIA focuses on:
 
-## Repository policy
+- 📚 regulatory repositories;
+- ✅ compliance assessments;
+- 🧾 legal registers;
+- 📌 requirements management;
+- 🗂 evidence management;
+- 🛠 action plans;
+- 🔍 audits and inspections;
+- 📊 executive dashboards;
+- 🏭 QHSE and industrial compliance workflows.
 
-This public WORKSPACE repository must remain limited to public, non-sensitive overview content.
+NORMIA is designed for organizations that need enterprise-grade compliance governance across sites, teams, risks, and regulatory domains.
 
-Private project code and internal documentation are maintained in separate private repositories with separate access controls.
+---
+
+# 🧱 REGPRO
+
+**REGPRO** is an existing regulatory compliance SaaS undergoing refactoring and modernization.
+
+It acts as an important business and operational knowledge source.
+
+Its role in the ecosystem is to preserve and analyze:
+
+- 🧠 regulatory compliance logic;
+- 🧩 existing workflows;
+- 🗃 data structures;
+- 🛠 operational lessons;
+- ⚙️ legacy implementation patterns;
+- 🔁 reusable business concepts.
+
+REGPRO is treated as a valuable source of domain knowledge, while future architecture decisions remain subject to critical review and modernization.
+
+---
+
+# ❄️ SNOWIA
+
+**SNOWIA** is an AI-assisted system for ServiceNow ticket resolution.
+
+Its purpose is to support operational IT workflows through:
+
+- 🎫 ticket analysis;
+- 🧭 incident qualification;
+- 🛠 resolution assistance;
+- 📚 knowledge capitalization;
+- 🧾 structured documentation;
+- 🔁 repeatable support workflows;
+- 🤖 AI-assisted operational reasoning.
+
+SNOWIA is designed to improve consistency, speed, and traceability in ticket handling while keeping human control over critical decisions.
+
+---
+
+# 🧠 AAOS
+
+**AAOS** stands for **ALAMIA AI Operating System**.
+
+It is the AI execution and governance layer of the ALAMIA ecosystem.
+
+AAOS centralizes:
+
+- 🤖 AI agents;
+- 🧠 prompts;
+- 🧰 skills;
+- ⚙️ tool configurations;
+- 🧭 orchestration methods;
+- 📏 execution standards;
+- 🔐 AI safety rules;
+- 🧪 validation workflows;
+- 📚 reusable AI operating practices.
+
+AAOS exists to make AI-assisted work more structured, reliable, auditable, and reusable across ALAMIA projects.
+
+---
+
+# 📈 AGOS
+
+**AGOS** stands for **ALAMIA Growth Operating System**.
+
+It is the marketing, sales, and go-to-market layer of the ecosystem.
+
+AGOS centralizes:
+
+- 🎯 positioning;
+- 🔎 SEO strategy;
+- 📣 content strategy;
+- 💼 sales assets;
+- 📬 outreach systems;
+- 🌍 market expansion;
+- 🧲 lead generation;
+- 🧱 offer structuring;
+- 📊 growth execution.
+
+AGOS is designed to transform ALAMIA’s products and services into a coherent commercial engine.
+
+---
+
+# 📚 DOCIA
+
+**DOCIA** is the documentation intelligence system of the ALAMIA ecosystem.
+
+It is dedicated to organizing and transforming operational knowledge into structured, reusable, AI-friendly documentation.
+
+DOCIA focuses on:
+
+- 📘 HOW_TO_DO guides;
+- 🧾 procedures;
+- 🧭 runbooks;
+- 🗂 templates;
+- 🧠 knowledge assets;
+- 🏗 internal methods;
+- 🛠 operational know-how;
+- 🤖 documentation usable by both humans and AI agents.
+
+DOCIA helps preserve knowledge, reduce ambiguity, and make execution more repeatable.
+
+---
+
+## 🏗 Repository Architecture
+
+This public repository is intentionally minimal.
+
+```text
+WORKSPACE
+├── README.md      # Public overview
+└── .gitignore     # Safety rule: prevents private content from being tracked
