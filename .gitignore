@@ -1,0 +1,7 @@
+﻿# WORKSPACE public repository
+# Only the public README and this safety file are tracked.
+
+*
+
+!README.md
+!.gitignore
